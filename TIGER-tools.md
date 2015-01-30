@@ -1,0 +1,1 @@
+The TIGER tools support various operations, such as transforming shapefiles from NAD83 to WGS84, splitting shapefiles into more palatable chunks, converting them to geojson, and generating Metadata files.
